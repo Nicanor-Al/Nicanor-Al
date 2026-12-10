@@ -20,9 +20,9 @@ Trabajo en soporte de IT y me estoy orientando hacia **infraestructura, automati
 
 | Proyecto | Qué es |
 |---|---|
-| [Diario de aprendizaje](https://github.com/Nicanor-A1/Nicanor-A1.github.io) | Mi sitio personal: un registro de lo que aprendo, con un mini piano y un generador de paletas de color. |
-| [Informe de salud de PC](https://github.com/Nicanor-A1/informe-salud-pc) | Script de PowerShell que revisa el estado de mi PC y genera un informe semanal con un modelo de IA que corre localmente (Ollama). Nada sale de la computadora. |
-| [Universe Database](https://github.com/Nicanor-A1/freecodecamp-universe-database-nic) | Base de datos de cuerpos celestes en PostgreSQL. |
+| [Diario de aprendizaje](https://github.com/Nicanor-Al/Nicanor-Al.github.io) | Mi sitio personal: un registro de lo que aprendo, con un mini piano y un generador de paletas de color. |
+| [Informe de salud de PC](https://github.com/Nicanor-Al/informe-salud-pc) | Script de PowerShell que revisa el estado de mi PC y genera un informe semanal con un modelo de IA que corre localmente (Ollama). Nada sale de la computadora. |
+| [Universe Database](https://github.com/Nicanor-Al/freecodecamp-universe-database-nic) | Base de datos de cuerpos celestes en PostgreSQL. |
 
 ### 🧭 Hacia dónde voy
 
@@ -43,4 +43,4 @@ Toco música y saco fotos. Mi idea es ir juntando las tres cosas: herramientas p
 
 - 📷 Fotos: [@nicanor.bass](https://www.instagram.com/nicanor.bass/)
 <!-- - 🎵 Música: [link a tu Bandcamp, SoundCloud o Spotify]() -->
-- ✉️ Email: nicanoralbajo@gmail.com
+<!-- - ✉️ Email: tu@email.com -->
