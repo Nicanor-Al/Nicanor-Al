@@ -43,4 +43,4 @@ Toco música y saco fotos. Mi idea es ir juntando las tres cosas: herramientas p
 
 - 📷 Fotos: [@nicanor.bass](https://www.instagram.com/nicanor.bass/)
 <!-- - 🎵 Música: [link a tu Bandcamp, SoundCloud o Spotify]() -->
-<!-- - ✉️ Email: tu@email.com -->
+- ✉️ Email: nicanoralbajo@gmail.com
