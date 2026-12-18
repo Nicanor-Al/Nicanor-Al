@@ -5,7 +5,7 @@ Me interesa el punto donde se cruzan el código, el sonido y la imagen: hacer co
 
 Trabajo en soporte de IT y me estoy orientando hacia **infraestructura, automatización y cloud (DevOps)**: me gusta armar cosas que funcionen solas.
 
-### 🌱 Lo que estoy aprendiendo
+###  Lo que estoy aprendiendo
 
 - **Web:** HTML, CSS y JavaScript
 - **Audio en el navegador:** Web Audio API (osciladores, envolventes, síntesis)
@@ -22,9 +22,10 @@ Trabajo en soporte de IT y me estoy orientando hacia **infraestructura, automati
 |---|---|
 | [Diario de aprendizaje](https://github.com/Nicanor-Al/Nicanor-Al.github.io) | Mi sitio personal: un registro de lo que aprendo, con un mini piano y un generador de paletas de color. |
 | [Informe de salud de PC](https://github.com/Nicanor-Al/informe-salud-pc) | Script de PowerShell que revisa el estado de mi PC y genera un informe semanal con un modelo de IA que corre localmente (Ollama). Nada sale de la computadora. |
+| [Herramientas para Windows](https://github.com/Nicanor-Al/herramientas-windows) | Scripts de PowerShell que automatizan el mantenimiento de mi PC: limpieza, backup mensual a OneDrive y un monitor de cortes de red que distingue fallas locales de las del proveedor. Corren solos cada semana junto con el informe de salud. |
 | [Universe Database](https://github.com/Nicanor-Al/freecodecamp-universe-database-nic) | Base de datos de cuerpos celestes en PostgreSQL. |
 
-### 🧭 Hacia dónde voy
+###  Hacia dónde voy
 
 Estoy siguiendo una hoja de ruta de DevOps, paso a paso y documentando todo:
 
